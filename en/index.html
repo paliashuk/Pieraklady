@@ -3,10 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kanstantsin Loichyts | Language Services</title>
-    <meta name="description" content="Professional translation, interpreting, localization and AI language services in Belarusian, Ukrainian, Russian and English.">
+    <title>Pieraklady | Localization & Language Operations Agency</title>
+    <meta name="description" content="Pieraklady is a boutique localization and language operations agency for Belarusian, Ukrainian, Russian, Polish and English: translation, LQA, AI training data, audiovisual localization and multilingual project management.">
     <link rel="stylesheet" href="../style.css">
     <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- NEW: styles for the added sections only. Existing style.css is untouched.
+         You can move these into style.css later. -->
+    <style>
+        .stats { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+        .stats li { display: flex; flex-direction: column; }
+        .stats strong { font-size: 1.6rem; line-height: 1.2; }
+        .stats span { font-size: .95rem; opacity: .75; }
+
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 1rem; }
+        .card { border: 1px solid rgba(128,128,128,.35); border-radius: 8px; padding: 1.1rem 1.25rem; }
+        .card h3 { margin-top: 0; }
+        .card p, .card ul { margin-bottom: 0; }
+
+        .tag-list { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; margin: 1rem 0 0; }
+        .tag-list li { border: 1px solid rgba(128,128,128,.4); border-radius: 999px; padding: .25rem .8rem; font-size: .95rem; }
+
+        .steps { padding-left: 1.2rem; }
+        .steps li { margin-bottom: .6rem; }
+
+        .cta-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+        .btn { display: inline-block; padding: .65rem 1.2rem; border-radius: 6px; border: 1px solid currentColor; font-weight: 600; text-decoration: none; }
+        .btn:focus-visible, .top-nav a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+        .note { font-size: .9rem; opacity: .75; }
+
+        .quote-form { display: grid; gap: .9rem; max-width: 560px; margin-top: 1rem; }
+        .quote-form label { display: grid; gap: .3rem; font-weight: 600; }
+        .quote-form input, .quote-form select, .quote-form textarea { font: inherit; padding: .55rem .7rem; border: 1px solid rgba(128,128,128,.5); border-radius: 6px; }
+        .quote-form .btn { justify-self: start; background: none; color: inherit; cursor: pointer; font: inherit; font-weight: 600; }
+        .hero-fields { margin-top: .5rem; }
+    </style>
 </head>
 
 <body>
@@ -16,14 +48,16 @@
         <a href="#start" class="brand">
             <img src="../materials/logo2.png" alt="Pieraklady logo" id="logo">
             <div class="brand-text">
-                <span class="brand-name">Kanstantsin Loichyts</span>
-                <span class="brand-sub">Belarusian Language Service Provider</span>
+                <span class="brand-name">Pieraklady</span>
+                <span class="brand-sub">Boutique Localization &amp; Language Operations Agency</span>
             </div>
         </a>
 
         <nav class="top-nav">
             <a href="#about">About</a>
             <a href="#services">Services</a>
+            <a href="#domains">Domains</a>
+            <a href="#work">Work</a>
             <a href="#clients">Testimonials</a>
             <a href="#contact">Contact</a>
             <span class="lang-switch">
@@ -39,20 +73,34 @@
     <section id="start" class="hero">
         <div class="hero-inner">
             <img src="../materials/loichyts_photo.webp"
-                 alt="Kanstantsin Loichyts portrait"
+                 alt="Kanstantsin Loichyts, founder of Pieraklady"
                  class="hero-photo">
 
             <div class="hero-text">
-                <h1>Kanstantsin Loichyts</h1>
+                <h1>Pieraklady</h1>
                 <p class="hero-lead">
-                    Language services in Belarusian, Ukrainian, Russian and English.
+                    Localization and multilingual content operations for Belarusian, Ukrainian,
+                    Russian, Polish and English markets.
                 </p>
                 <p class="hero-services">
-                    Translation · Interpreting · Localization · Project Management · AI Training
+                    Translation · Localization · LQA · AI Training Data · Audiovisual · Project Management
                 </p>
                 <p class="hero-fields">
-                    Business · Medical · Literary · Localization · Academic · Legal
+                    Software · Gaming · Media · AI · Education · Marketing · Business · Journalism · Technical Content
                 </p>
+
+                <div class="cta-row">
+                    <a class="btn" href="https://calendly.com/kastus-languageservices/30min">Book a free consultation</a>
+                    <a class="btn" href="#quote">Request a quote</a>
+                </div>
+
+                <!-- NEW: credibility strip -->
+                <ul class="stats">
+                    <li><strong>12+</strong><span>projects completed</span></li>
+                    <li><strong>5</strong><span>languages</span></li>
+                    <li><strong>5.0</strong><span>client rating on Upwork</span></li>
+                    <li><strong>Top Rated</strong><span>100% Job Success</span></li>
+                </ul>
             </div>
         </div>
     </section>
@@ -60,10 +108,12 @@
 
     <!-- INTRO -->
     <section class="intro">
-        <h2>“My lingo is your bingo!”</h2>
+        <h2>LANGUAGE. CULTURE. CONNECTION.</h2>
         <p>
-            I'm Kanstantsin Loichyts, an experienced translator, interpreter and localization consultant.
-            I work with care, clarity and cultural sensitivity to ensure that every message resonates with its audience.
+            Pieraklady helps companies, media teams, NGOs, startups and global platforms localize
+            content naturally and efficiently. We combine linguistic expertise with scalable
+            workflows, so your multilingual content is culturally accurate, even on tight deadlines
+            and in complex environments.
         </p>
     </section>
 
@@ -72,20 +122,46 @@
     <section id="about">
         <h2>About</h2>
         <p>
-            I am a language industry professional with a proven track record in translation,
-            interpreting, localization and project management. My working languages are
-            Belarusian, Ukrainian, Russian and English.
+            Pieraklady (Belarusian for “translations”) began as the personal practice of
+            Kanstantsin Loichyts and has grown into a boutique agency with dedicated teams working
+            in Belarusian, Ukrainian, Russian, Polish and English, plus a number of other languages
+            of Europe and Asia. We have completed over a dozen
+            projects for clients across localization, media, and AI language data.
         </p>
 
         <p>
-            With a degree in Linguistics and certifications in Business Administration and Analysis,
-            I combine linguistic precision with project coordination expertise. I understand that
-            meaning goes far beyond literal accuracy.
+            We focus on Eastern European and Slavic-language markets, where native-level nuance
+            matters most and where generic providers often fall short. Our linguists are native
+            speakers with subject expertise, and every project is led by a project manager who
+            owns quality and delivery.
         </p>
 
         <p>
-            For larger multilingual projects, I coordinate trusted teams of linguists to ensure
-            consistency, quality and timely delivery.
+            Our team works across many time zones in the Americas, Europe and Asia, which gives us wide
+            coverage for client communication.
+        </p>
+
+        <!-- NEW: languages -->
+        <h3>Working languages</h3>
+        <ul class="tag-list">
+            <li>Belarusian</li>
+            <li>Ukrainian</li>
+            <li>Russian</li>
+            <li>Polish</li>
+            <li>English</li>
+            <li>Other languages of Europe and Asia on request</li>
+        </ul>
+    </section>
+
+
+    <!-- NEW: LEADERSHIP -->
+    <section id="leadership">
+        <h2>Leadership</h2>
+        <p>
+            <strong>Kanstantsin Loichyts</strong>, founder. Translator, interpreter and localization
+            consultant with a degree in Linguistics and certifications in Business Administration and
+            Analysis. He leads projects and also works on them as a linguist, hands-on, while coordinating
+            the team to keep terminology, style and quality consistent from the first file to the last.
         </p>
     </section>
 
@@ -94,43 +170,152 @@
     <section id="services">
         <h2>Services</h2>
 
-        <h3>Translation, Editing & Proofreading</h3>
-        <ul>
-            <li>Diplomas, certificates and licenses</li>
-            <li>Books and literary translation</li>
-            <li>Reports and essays</li>
-            <li>Popular science texts</li>
-        </ul>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Translation, Localization &amp; Transcreation</h3>
+                <ul>
+                    <li>Website, software, game and marketing localization</li>
+                    <li>SEO localization</li>
+                    <li>Business, technical, medical and literary texts</li>
+                    <li>Certified documents: diplomas, certificates, licenses</li>
+                </ul>
+            </div>
 
-        <h3>Medical & Business Interpreting</h3>
-        <ul>
-            <li>Medical appointments and evaluations</li>
-            <li>Business meetings and negotiations</li>
-            <li>NGO and governmental dialogues</li>
-            <li>Educational conferences</li>
-        </ul>
+            <div class="card">
+                <h3>Linguistic QA &amp; Editing</h3>
+                <ul>
+                    <li>Language quality assurance (LQA)</li>
+                    <li>Editing and proofreading</li>
+                    <li>Machine translation post-editing (MTPE)</li>
+                </ul>
+            </div>
 
-        <h3>Localization</h3>
-        <ul>
-            <li>Video and multimedia localization</li>
-            <li>Game and software localization</li>
-            <li>Language quality assurance (LQA)</li>
-        </ul>
+            <div class="card">
+                <h3>Multilingual Project Management</h3>
+                <ul>
+                    <li>Project planning and delivery</li>
+                    <li>Vendor coordination and talent acquisition</li>
+                    <li>Workflow building and automation</li>
+                    <li>Quality control</li>
+                </ul>
+            </div>
 
-        <h3>Project Management</h3>
-        <ul>
-            <li>Talent acquisition</li>
-            <li>Project planning and delivery</li>
-            <li>Team coordination</li>
-            <li>Quality control</li>
-        </ul>
+            <div class="card">
+                <h3>AI Training &amp; Language Data</h3>
+                <ul>
+                    <li>Data collection, including native-speaker voice recording</li>
+                    <li>Data annotation and LLM evaluation</li>
+                    <li>Audio and video transcription</li>
+                    <li>Multilingual dataset preparation</li>
+                </ul>
+            </div>
 
-        <h3>AI Training & Language Data</h3>
-        <ul>
-            <li>Audio/video transcription</li>
-            <li>Data annotation</li>
-            <li>Multilingual dataset preparation</li>
+            <div class="card">
+                <h3>Audiovisual Localization</h3>
+                <ul>
+                    <li>Subtitling and transcription</li>
+                    <li>Video and multimedia localization</li>
+                    <li>Script and voice-over support</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Interpreting</h3>
+                <ul>
+                    <li>Consecutive interpreting</li>
+                    <li>Business meetings and negotiations</li>
+                    <li>Medical appointments and evaluations</li>
+                    <li>NGO, governmental and educational events</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- NEW: DOMAINS -->
+    <section id="domains">
+        <h2>Domains</h2>
+        <p>We work with content where accuracy, tone and cultural fit matter.</p>
+        <ul class="tag-list">
+            <li>Software</li>
+            <li>Gaming</li>
+            <li>Media</li>
+            <li>AI</li>
+            <li>Education</li>
+            <li>Marketing</li>
+            <li>Business</li>
+            <li>Journalism</li>
+            <li>Technical content</li>
         </ul>
+    </section>
+
+
+    <!-- NEW: HOW WE WORK -->
+    <section id="process">
+        <h2>How we work</h2>
+        <ol class="steps">
+            <li><strong>Brief.</strong> We review your content, languages, audience and deadline, then send a clear quote.</li>
+            <li><strong>Team.</strong> We assign native-speaker linguists who know your subject area.</li>
+            <li><strong>Delivery.</strong> Your project manager coordinates the work and keeps terminology consistent across languages.</li>
+            <li><strong>Quality check.</strong> A second linguist reviews the work before it reaches you.</li>
+        </ol>
+    </section>
+
+
+    <!-- NEW: SELECTED WORK -->
+    <section id="work">
+        <h2>Selected work</h2>
+        <p class="note">Client names are kept confidential. Details available on request.</p>
+
+        <div class="card-grid">
+            <div class="card">
+                <h3>SEO localization for a hosting company</h3>
+                <p>
+                    Russian localization and copywriting of technical website content,
+                    adapted for search and conversion rather than translated word for word.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Multilingual proofreading project</h3>
+                <p>
+                    Large-scale proofreading of Belarusian, Russian and Ukrainian texts
+                    for English-language publication, handled by a coordinated team.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Voice data for AI training</h3>
+                <p>
+                    Recruiting and managing native Belarusian speakers to record
+                    high-fidelity voice data, plus transcription and quality review.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Voice-over and data collection: English and English–Russian</h3>
+                <p>
+                    Voice-over recording and speech data collection in English and in
+                    English–Russian, with native-speaker talent, script support and quality review.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Voice-over and data collection: Ukrainian and Polish</h3>
+                <p>
+                    Voice-over recording and speech data collection in Ukrainian and Polish,
+                    from talent sourcing to delivery of checked audio.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>LLM evaluation</h3>
+                <p>
+                    Native-speaker evaluation of language model output in Belarusian,
+                    Russian, Ukrainian and Polish.
+                </p>
+            </div>
+        </div>
     </section>
 
 
@@ -147,25 +332,67 @@
             “His quality was consistently above expectations,
             and his communication remained excellent even in high-stress situations.”
         </blockquote>
+
+        <!-- NEW: Upwork review (from your profile) -->
+        <blockquote>
+            “Extremely professional, able to work within my time frame and did an amazing job.”
+            <br><span class="note">Upwork client review, 5.0 rating</span>
+        </blockquote>
+    </section>
+
+
+    <!-- NEW: QUOTE REQUEST -->
+    <section id="quote">
+        <h2>Request a quote</h2>
+        <p>Tell us what you need. We reply with a plan and a quote.</p>
+
+        <!-- Replace YOUR_FORM_ID with your Formspree form ID (formspree.io), or swap this
+             action for any form service that accepts a POST. -->
+        <form class="quote-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <label>Name <input type="text" name="name" required></label>
+            <label>Email <input type="email" name="email" required></label>
+            <label>Service
+                <select name="service">
+                    <option>Translation &amp; localization</option>
+                    <option>Linguistic QA &amp; editing</option>
+                    <option>AI training &amp; language data</option>
+                    <option>Voice-over &amp; audiovisual</option>
+                    <option>Interpreting</option>
+                    <option>Project management</option>
+                    <option>Other</option>
+                </select>
+            </label>
+            <label>Languages <input type="text" name="languages" placeholder="e.g. English to Belarusian"></label>
+            <label>Deadline <input type="text" name="deadline" placeholder="Date or timeframe"></label>
+            <label>Project details <textarea name="details" rows="5"></textarea></label>
+            <button class="btn" type="submit">Send request</button>
+        </form>
     </section>
 
 
     <!-- CONTACT -->
     <section id="contact">
         <h2>Contact</h2>
+        <p>Tell us about your project, languages and deadline. We reply with a clear plan and quote.</p>
+
+        <div class="cta-row">
+            <a class="btn" href="https://calendly.com/kastus-languageservices/30min">Book a free consultation</a>
+            <a class="btn" href="mailto:kastus.languageservices@gmail.com">Email us</a>
+        </div>
 
         <p>Email: <a href="mailto:kastus.languageservices@gmail.com">kastus.languageservices@gmail.com</a></p>
         <p>Phone: +995 579 065 329 (WhatsApp)</p>
         <p><a href="https://www.linkedin.com/company/pieraklady/">LinkedIn</a></p>
         <p><a href="https://www.proz.com/profile/3650299">Proz</a></p>
-        <p><a href="https://calendly.com/kastus-languageservices/30min">Book a free consultation</a></p>
+        <!-- NEW: add your Upwork agency profile URL below -->
+        <p><a href="https://www.upwork.com/">Upwork agency profile</a></p>
     </section>
 
 </main>
 
 
 <footer>
-    <p>© 2026 Kanstantsin Loichyts</p>
+    <p>© 2026 Pieraklady. Founded by Kanstantsin Loichyts.</p>
 </footer>
 
 </body>
