@@ -8,6 +8,7 @@
   --muted: #64748b;
   --accent: #2f6fed;
   --border: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
   --radius: 14px;
   --container: 1100px;
 }
@@ -16,6 +17,16 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
@@ -35,6 +46,15 @@ img {
 a {
   text-decoration: none;
   color: var(--accent);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
 }
 
 main {
@@ -73,6 +93,11 @@ ul {
   margin-bottom: 30px;
 }
 
+.note {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
 /* =========================
    HEADER
 ========================= */
@@ -87,6 +112,8 @@ header {
   margin: 0 auto;
   padding: 20px;
   display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
   justify-content: space-between;
   align-items: center;
 }
@@ -114,13 +141,30 @@ header {
 
 .top-nav {
   display: flex;
-  gap: 24px;
+  gap: 20px;
   align-items: center;
   font-size: 0.95rem;
 }
 
 .lang-switch {
+  display: flex;
+  gap: 6px;
+  align-items: center;
   color: var(--muted);
+  font-weight: 500;
+}
+
+.lang-switch a {
+  opacity: 0.6;
+  transition: 0.2s ease;
+}
+
+.lang-switch a:hover {
+  opacity: 1;
+}
+
+.lang-switch strong {
+  font-weight: 700;
 }
 
 /* =========================
@@ -163,6 +207,31 @@ header {
   opacity: 0.9;
 }
 
+/* Hero credibility strip */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stats li {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats strong {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.stats span {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
 /* =========================
    SECTIONS
 ========================= */
@@ -179,9 +248,170 @@ section {
 
 blockquote {
   font-style: italic;
-  margin-bottom: 20px;
+  margin: 0 0 20px;
   padding-left: 20px;
   border-left: 3px solid var(--accent);
+}
+
+blockquote .note {
+  font-style: normal;
+}
+
+/* =========================
+   CARDS (services, work)
+========================= */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  background: var(--bg);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card p,
+.card ul {
+  margin-bottom: 0;
+}
+
+/* =========================
+   TAGS (languages, domains)
+========================= */
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag-list li {
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 0.95rem;
+}
+
+/* =========================
+   PROCESS
+========================= */
+
+.steps {
+  padding-left: 22px;
+  margin-bottom: 0;
+}
+
+.steps li {
+  margin-bottom: 10px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* On the gradient hero: white outline, first button filled */
+.hero .btn {
+  border-color: #fff;
+  color: #fff;
+}
+
+.hero .btn:first-child {
+  background: #fff;
+  color: var(--text);
+}
+
+.hero .btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.hero .btn:first-child:hover {
+  background: #fff;
+  color: var(--accent);
+}
+
+/* Primary button in contact and form */
+#contact .cta-row .btn:first-child,
+.quote-form .btn {
+  background: var(--accent);
+  color: #fff;
+}
+
+#contact .cta-row .btn:first-child:hover,
+.quote-form .btn:hover {
+  opacity: 0.9;
+}
+
+/* =========================
+   QUOTE FORM
+========================= */
+
+.quote-form {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+  margin-top: 20px;
+}
+
+.quote-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  width: 100%;
+  font: inherit;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg);
+  padding: 10px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+}
+
+.quote-form .btn {
+  justify-self: start;
 }
 
 /* =========================
@@ -191,6 +421,14 @@ blockquote {
 #contact a {
   display: inline-block;
   margin-bottom: 10px;
+}
+
+#contact .cta-row {
+  margin-bottom: 20px;
+}
+
+#contact .cta-row .btn {
+  margin-bottom: 0;
 }
 
 /* =========================
@@ -220,26 +458,23 @@ footer {
     width: 140px;
   }
 
-  .top-nav {
-    display: none;
+  .hero .cta-row,
+  .stats {
+    justify-content: center;
   }
-}
-.lang-switch {
-  display: flex;
-  gap: 6px;
-  align-items: center;
-  font-weight: 500;
-}
 
-.lang-switch a {
-  opacity: 0.6;
-  transition: 0.2s ease;
-}
+  /* Keep navigation and the language switch reachable on mobile:
+     a single scrollable row under the brand instead of hiding it */
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 
-.lang-switch a:hover {
-  opacity: 1;
-}
-
-.lang-switch strong {
-  font-weight: 700;
+  .top-nav {
+    width: 100%;
+    gap: 18px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 4px;
+  }
 }
