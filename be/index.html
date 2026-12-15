@@ -3,10 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Канстанцін Лойчыц | Лінгвістычныя паслугі</title>
-<meta name="description" content="Прафесійныя перакладчыцкія і лінгвістычныя паслугі.">
+<title>Pieraklady | Агенцтва лакалізацыі і моўных аперацый</title>
+<meta name="description" content="Pieraklady — бутыкавае агенцтва лакалізацыі і моўных аперацый для беларускай, украінскай, рускай, польскай і англійскай моў: пераклад, LQA, даныя для навучання ШІ, аўдыёвізуальная лакалізацыя і кіраванне шматмоўнымі праектамі.">
 <link rel="stylesheet" href="../style.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Raleway:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- NEW: стылі толькі для новых секцый. Існуючы style.css не мяняецца. -->
+<style>
+.stats { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.stats li { display: flex; flex-direction: column; }
+.stats strong { font-size: 1.6rem; line-height: 1.2; }
+.stats span { font-size: .95rem; opacity: .75; }
+
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 1rem; }
+.card { border: 1px solid rgba(128,128,128,.35); border-radius: 8px; padding: 1.1rem 1.25rem; }
+.card h3 { margin-top: 0; }
+.card p, .card ul { margin-bottom: 0; }
+
+.tag-list { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; margin: 1rem 0 0; }
+.tag-list li { border: 1px solid rgba(128,128,128,.4); border-radius: 999px; padding: .25rem .8rem; font-size: .95rem; }
+
+.steps { padding-left: 1.2rem; }
+.steps li { margin-bottom: .6rem; }
+
+.cta-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+.btn { display: inline-block; padding: .65rem 1.2rem; border-radius: 6px; border: 1px solid currentColor; font-weight: 600; text-decoration: none; }
+.btn:focus-visible, .top-nav a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+.note { font-size: .9rem; opacity: .75; }
+.hero-fields { margin-top: .5rem; }
+
+.quote-form { display: grid; gap: .9rem; max-width: 560px; margin-top: 1rem; }
+.quote-form label { display: grid; gap: .3rem; font-weight: 600; }
+.quote-form input, .quote-form select, .quote-form textarea { font: inherit; padding: .55rem .7rem; border: 1px solid rgba(128,128,128,.5); border-radius: 6px; }
+.quote-form .btn { justify-self: start; background: none; color: inherit; cursor: pointer; font: inherit; font-weight: 600; }
+</style>
 </head>
 
 <body>
@@ -15,16 +46,18 @@
 <div class="header-inner">
 
 <a href="#start" class="brand">
-<img src="../materials/logo2.png" alt="Pieraklady logo" id="logo">
+<img src="../materials/logo2.png" alt="Лагатып Pieraklady" id="logo">
 <div class="brand-text">
-<span class="brand-name">Канстанцін Лойчыц</span>
-<span class="brand-sub">Лінгвістычныя паслугі</span>
+<span class="brand-name">Pieraklady</span>
+<span class="brand-sub">Бутыкавае агенцтва лакалізацыі і моўных аперацый</span>
 </div>
 </a>
 
 <nav class="top-nav">
-<a href="#about">Пра мяне</a>
+<a href="#about">Пра нас</a>
 <a href="#services">Паслугі</a>
+<a href="#domains">Сферы</a>
+<a href="#work">Праекты</a>
 <a href="#clients">Водгукі</a>
 <a href="#contact">Кантакты</a>
 
@@ -40,112 +73,317 @@
 
 <main>
 
+<!-- HERO -->
 <section id="start" class="hero">
 <div class="hero-inner">
 
 <img src="../materials/loichyts_photo.webp"
-alt="Канстанцін Лойчыц"
+alt="Канстанцін Лойчыц, заснавальнік Pieraklady"
 class="hero-photo">
 
 <div class="hero-text">
-<h1>Канстанцін Лойчыц</h1>
+<h1>Pieraklady</h1>
 <p class="hero-lead">
-Лінгвістычныя паслугі на беларускай, украінскай, рускай і англійскай мовах.
+Лакалізацыя і шматмоўныя кантэнт-аперацыі для рынкаў з беларускай, украінскай,
+рускай, польскай і англійскай мовамі.
 </p>
 <p class="hero-services">
-Пераклад · Вусны пераклад · Лакалізацыя · Кіраванне праектамі · Трэніроўка ШІ
+Пераклад · Лакалізацыя · LQA · Даныя для ШІ · Аўдыёвізуальны кантэнт · Кіраванне праектамі
 </p>
 <p class="hero-fields">
-Бізнес · Медыцына · Літаратура · Акадэмічныя · Юрыдычныя
+Праграмнае забеспячэнне · Гульні · Медыя · ШІ · Адукацыя · Маркетынг · Бізнес · Журналістыка · Тэхнічны кантэнт
 </p>
+
+<div class="cta-row">
+<a class="btn" href="https://calendly.com/kastus-languageservices/30min">Заказаць бясплатную кансультацыю</a>
+<a class="btn" href="#quote">Запытаць разлік кошту</a>
+</div>
+
+<ul class="stats">
+<li><strong>12+</strong><span>выкананых праектаў</span></li>
+<li><strong>5</strong><span>моў</span></li>
+<li><strong>5.0</strong><span>ацэнка кліентаў на Upwork</span></li>
+<li><strong>Top Rated</strong><span>100% Job Success</span></li>
+</ul>
 </div>
 
 </div>
 </section>
 
+<!-- INTRO -->
 <section class="intro">
-<h2>“Трапная мова — бізнесу аснова.”</h2>
+<h2>МОВА. КУЛЬТУРА. СУВЯЗЬ.</h2>
 <p>
-Дасведчаны перакладчык і кансультант па лакалізацыі.
-Дакладнасць, яснасць і ўлік культурнага кантэксту.
+Pieraklady дапамагае кампаніям, медыя-камандам, НДА, стартапам і глабальным
+платформам лакалізаваць кантэнт натуральна і эфектыўна. Мы спалучаем лінгвістычную
+экспертызу з маштабаванымі працэсамі, каб ваш шматмоўны кантэнт быў культурна дакладным,
+нават у сціслыя тэрміны і ў складаных умовах.
 </p>
 </section>
 
+<!-- ABOUT -->
 <section id="about">
-<h2>Пра мяне</h2>
+<h2>Пра нас</h2>
 <p>
-Прафесіянал у сферы перакладу, лакалізацыі і кіравання праектамі.
+Pieraklady («пераклады») пачыналася як асабістая практыка Канстанціна Лойчыца і вырасла
+ў бутыкавае агенцтва са спецыялізаванымі камандамі, якія працуюць на беларускай,
+украінскай, рускай, польскай і англійскай мовах, а таксама на шэрагу іншых моў Еўропы і Азіі.
+Мы выканалі больш за дзясятак праектаў для кліентаў у галіне лакалізацыі, медыя і моўных даных для ШІ.
 </p>
+
 <p>
-Працоўныя мовы: беларуская, украінская, руская і англійская.
+Мы факусуемся на рынках Усходняй Еўропы і славянскіх мовах, дзе асабліва важныя
+нюансы роднай мовы і дзе універсальныя правайдары часта губляюць якасць. Нашы лінгвісты —
+носьбіты мовы з прадметнай экспертызай, а кожным праектам кіруе праект-менеджар, які
+адказвае за якасць і тэрміны.
+</p>
+
+<p>
+Наша каманда працуе ў многіх гадзінных паясах Амерыкі, Еўропы і Азіі, таму мы
+лёгка трымаем сувязь з кліентамі.
+</p>
+
+<h3>Працоўныя мовы</h3>
+<ul class="tag-list">
+<li>Беларуская</li>
+<li>Украінская</li>
+<li>Руская</li>
+<li>Польская</li>
+<li>Англійская</li>
+<li>Іншыя мовы Еўропы і Азіі па запыце</li>
+</ul>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership">
+<h2>Кіраўніцтва</h2>
+<p>
+<strong>Канстанцін Лойчыц</strong>, заснавальнік. Перакладчык, вусны перакладчык і
+кансультант па лакалізацыі, мае ступень па лінгвістыцы і сертыфікаты па бізнес-адміністраванні
+і аналізе. Ён кіруе праектамі і сам працуе над імі як лінгвіст, а таксама каардынуе каманду,
+каб тэрміналогія, стыль і якасць былі аднастайнымі ад першага файла да апошняга.
 </p>
 </section>
 
+<!-- SERVICES -->
 <section id="services">
 <h2>Паслугі</h2>
 
-<h3>Пераклад і рэдагаванне</h3>
+<div class="card-grid">
+<div class="card">
+<h3>Пераклад, лакалізацыя і транскрэацыя</h3>
 <ul>
-<li>Літаратурны пераклад</li>
-<li>Аналітычныя тэксты</li>
-<li>Медыцынскія і бізнес-дакументы</li>
+<li>Лакалізацыя вэбсайтаў, праграм, гульняў і маркетынгу</li>
+<li>SEO-лакалізацыя</li>
+<li>Бізнес-, тэхнічныя, медыцынскія і літаратурныя тэксты</li>
+<li>Афіцыйныя дакументы: дыпломы, сертыфікаты, ліцэнзіі</li>
 </ul>
+</div>
 
-<h3>Вусны пераклад</h3>
+<div class="card">
+<h3>Лінгвістычны кантроль якасці і рэдагаванне</h3>
 <ul>
-<li>Медыцынскія кансультацыі</li>
-<li>Бізнес-перамовы</li>
-<li>Канферэнцыі і сустрэчы</li>
+<li>Лінгвістычны кантроль якасці (LQA)</li>
+<li>Рэдагаванне і карэктура</li>
+<li>Пострэдагаванне машыннага перакладу (MTPE)</li>
 </ul>
+</div>
 
-<h3>Лакалізацыя</h3>
+<div class="card">
+<h3>Кіраванне шматмоўнымі праектамі</h3>
 <ul>
-<li>Вэбсайты і праграмнае забеспячэнне</li>
-<li>Гульні і мультымедыя</li>
-<li>LQA</li>
-</ul>
-
-<h3>Кіраванне праектамі</h3>
-<ul>
-<li>Каардынацыя каманд</li>
-<li>Планаванне</li>
+<li>Планаванне і выкананне праектаў</li>
+<li>Каардынацыя падрадчыкаў і пошук спецыялістаў</li>
+<li>Пабудова і аўтаматызацыя працэсаў</li>
 <li>Кантроль якасці</li>
 </ul>
+</div>
 
-<h3>Трэніроўка ШІ і даныя</h3>
+<div class="card">
+<h3>Трэніроўка ШІ і моўныя даныя</h3>
 <ul>
-<li>Транскрыпцыя</li>
-<li>Анатацыя</li>
-<li>Падрыхтоўка датасэтаў</li>
+<li>Збор даных, уключна з запісам галасоў носьбітаў мовы</li>
+<li>Анатацыя даных і ацэнка LLM</li>
+<li>Транскрыпцыя аўдыё і відэа</li>
+<li>Падрыхтоўка шматмоўных датасэтаў</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Аўдыёвізуальная лакалізацыя</h3>
+<ul>
+<li>Субцітры і транскрыпцыя</li>
+<li>Лакалізацыя відэа і мультымедыя</li>
+<li>Падтрымка сцэнарыяў і агучвання</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Вусны пераклад</h3>
+<ul>
+<li>Паслядоўны вусны пераклад</li>
+<li>Бізнес-сустрэчы і перамовы</li>
+<li>Медыцынскія кансультацыі і абследаванні</li>
+<li>Мерапрыемствы НДА, дзяржаўных і адукацыйных устаноў</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- DOMAINS -->
+<section id="domains">
+<h2>Сферы</h2>
+<p>Мы працуем з кантэнтам, дзе важныя дакладнасць, танальнасць і культурная дарэчнасць.</p>
+<ul class="tag-list">
+<li>Праграмнае забеспячэнне</li>
+<li>Гульні</li>
+<li>Медыя</li>
+<li>ШІ</li>
+<li>Адукацыя</li>
+<li>Маркетынг</li>
+<li>Бізнес</li>
+<li>Журналістыка</li>
+<li>Тэхнічны кантэнт</li>
 </ul>
 </section>
 
+<!-- PROCESS -->
+<section id="process">
+<h2>Як мы працуем</h2>
+<ol class="steps">
+<li><strong>Брыф.</strong> Мы вывучаем ваш кантэнт, мовы, аўдыторыю і тэрміны, а потым дасылаем зразумелы разлік кошту.</li>
+<li><strong>Каманда.</strong> Мы падбіраем лінгвістаў — носьбітаў мовы, якія разбіраюцца ў вашай тэматыцы.</li>
+<li><strong>Выкананне.</strong> Ваш праект-менеджар каардынуе працу і сочыць за аднастайнасцю тэрміналогіі ў розных мовах.</li>
+<li><strong>Праверка якасці.</strong> Другі лінгвіст правярае працу, перш чым яна дойдзе да вас.</li>
+</ol>
+</section>
+
+<!-- SELECTED WORK -->
+<section id="work">
+<h2>Выбраныя праекты</h2>
+<p class="note">Назвы кліентаў канфідэнцыйныя. Падрабязнасці — па запыце.</p>
+
+<div class="card-grid">
+<div class="card">
+<h3>SEO-лакалізацыя для хостынг-кампаніі</h3>
+<p>
+Руская лакалізацыя і капірайтынг тэхнічнага кантэнту сайта з адаптацыяй
+пад пошук і канверсію, а не дакладны пераклад слова ў слова.
+</p>
+</div>
+
+<div class="card">
+<h3>Шматмоўны праект па карэктуры</h3>
+<p>
+Буйная карэктура тэкстаў на беларускай, рускай і ўкраінскай мовах
+для публікацыі на англійскай, выкананая каардынаванай камандай.
+</p>
+</div>
+
+<div class="card">
+<h3>Галасавыя даныя для навучання ШІ</h3>
+<p>
+Пошук і каардынацыя носьбітаў беларускай мовы для запісу
+высакаякасных галасавых даных, а таксама транскрыпцыя і праверка якасці.
+</p>
+</div>
+
+<div class="card">
+<h3>Агучванне і збор даных: англійская і англійска-руская мовы</h3>
+<p>
+Запіс агучвання і збор маўленчых даных на англійскай і ў англійска-рускай
+камбінацыі: носьбіты мовы, падтрымка сцэнарыяў і праверка якасці.
+</p>
+</div>
+
+<div class="card">
+<h3>Агучванне і збор даных: украінская і польская мовы</h3>
+<p>
+Запіс агучвання і збор маўленчых даных на ўкраінскай і польскай мовах:
+ад пошуку выканаўцаў да перадачы праверанага аўдыё.
+</p>
+</div>
+
+<div class="card">
+<h3>Ацэнка LLM</h3>
+<p>
+Ацэнка вынікаў моўных мадэляў носьбітамі мовы на беларускай,
+рускай, украінскай і польскай мовах.
+</p>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
 <section id="clients">
 <h2>Водгукі</h2>
 
 <blockquote>
-«Высокі ўзровень прафесіяналізму і адказнасці.»
+«Канстанцін прадэманстраваў глыбокую лінгвістычную экспертызу і лідарскія якасці:
+кіраваў шматмоўнымі камандамі і ў сціслыя тэрміны даваў высакаякасныя пераклады.»
 </blockquote>
 
 <blockquote>
-«Надзейны і дакладны партнёр.»
+«Якасць заўсёды перавышала чаканні, а камунікацыя заставалася выдатнай
+нават у стрэсавых сітуацыях.»
+</blockquote>
+
+<blockquote>
+«Вельмі прафесійны, працаваў у мае тэрміны і выканаў працу цудоўна.»
+<br><span class="note">Водгук кліента на Upwork, ацэнка 5.0</span>
 </blockquote>
 </section>
 
+<!-- QUOTE REQUEST -->
+<section id="quote">
+<h2>Запытаць разлік кошту</h2>
+<p>Раскажыце, што вам патрэбна. Мы адкажам з планам і разлікам кошту.</p>
+
+<!-- Заменіце YOUR_FORM_ID на ID вашай формы Formspree (formspree.io). -->
+<form class="quote-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<label>Імя <input type="text" name="name" required></label>
+<label>Email <input type="email" name="email" required></label>
+<label>Паслуга
+<select name="service">
+<option>Пераклад і лакалізацыя</option>
+<option>Лінгвістычны кантроль якасці і рэдагаванне</option>
+<option>Трэніроўка ШІ і моўныя даныя</option>
+<option>Агучванне і аўдыёвізуальны кантэнт</option>
+<option>Вусны пераклад</option>
+<option>Кіраванне праектамі</option>
+<option>Іншае</option>
+</select>
+</label>
+<label>Мовы <input type="text" name="languages" placeholder="напрыклад, з англійскай на беларускую"></label>
+<label>Тэрмін <input type="text" name="deadline" placeholder="Дата або перыяд"></label>
+<label>Падрабязнасці праекта <textarea name="details" rows="5"></textarea></label>
+<button class="btn" type="submit">Адправіць запыт</button>
+</form>
+</section>
+
+<!-- CONTACT -->
 <section id="contact">
 <h2>Кантакты</h2>
+<p>Раскажыце пра праект, мовы і тэрміны. Мы адкажам з зразумелым планам і разлікам кошту.</p>
+
+<div class="cta-row">
+<a class="btn" href="https://calendly.com/kastus-languageservices/30min">Заказаць бясплатную кансультацыю</a>
+<a class="btn" href="mailto:kastus.languageservices@gmail.com">Напісаць на пошту</a>
+</div>
+
 <p>Email: <a href="mailto:kastus.languageservices@gmail.com">kastus.languageservices@gmail.com</a></p>
 <p>Тэлефон: +995 579 065 329 (WhatsApp)</p>
-<p><a href="https://www.linkedin.com/company/pieraklady//">LinkedIn</a></p>
+<p><a href="https://www.linkedin.com/company/pieraklady/">LinkedIn</a></p>
 <p><a href="https://www.proz.com/profile/3650299">Proz</a></p>
+<!-- Дадайце спасылку на ваш профіль агенцтва на Upwork -->
+<p><a href="https://www.upwork.com/">Профіль агенцтва на Upwork</a></p>
 </section>
 
 </main>
 
 <footer>
-<p>© 2026 Канстанцін Лойчыц</p>
+<p>© 2026 Pieraklady. Заснавальнік — Канстанцін Лойчыц.</p>
 </footer>
 
 </body>
 </html>
-
